@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/vs",
+      "destination": "https://rig-production-922abe7f.up.railway.app/vs"
+    },
+    {
+      "source": "/vs/:caminho*",
+      "destination": "https://rig-production-922abe7f.up.railway.app/vs/:caminho*"
+    }
+  ]
+}
